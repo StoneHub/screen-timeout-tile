@@ -1,0 +1,9 @@
+<p>Screen Timeout Tile adds a Quick Settings tile that switches the screen timeout between 30 seconds and 10 minutes with one tap. Use the long timeout while reading, cooking, presenting or debugging, and switch back to the short one when you are done.</p>
+<ul>
+<li>Each tap switches between the two presets; the tile subtitle shows the active timeout.</li>
+<li>Tile icons: a highlighted hourglass for 10 minutes, a dim clock for 30 seconds, and a lock while permission is still needed.</li>
+<li>A setup screen shows the permission status and the current timeout, and helps you place the tile. On Android 13 and newer it can add the tile through the system prompt; on older versions it explains how to add it in Quick Settings edit mode.</li>
+</ul>
+<p>Android protects the screen timeout setting, so the app asks for the "Modify system settings" permission, which you grant once in Android Settings. It changes no other setting.</p>
+<p>The app has no internet access, no accounts, no analytics and no always-running service.</p>
+<p>Requires Android 7.0 or newer.</p>

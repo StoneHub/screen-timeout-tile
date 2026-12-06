@@ -19,7 +19,11 @@ Do not treat a signed GitHub APK, a signed Play upload bundle, and a Play-distri
 - Certificate SHA-256: `EC:61:E0:4B:3C:48:E5:7B:25:A2:FC:A4:47:6F:D0:C7:8E:B6:73:CA:ED:E7:F4:88:04:00:8C:FC:DB:0E:F3:01`
 - Certificate validity: August 18, 2026 through January 3, 2054
 
-## Build a signed release
+## Publish a release
+
+GitHub releases are built by `.github/workflows/release.yml`, which calls the shared [`StoneHub/fdroid` android-release workflow](https://github.com/StoneHub/fdroid/blob/main/.github/workflows/android-release.yml). Push a `vX.Y.Z` tag equal to `versionName` (with a higher `versionCode`); the workflow signs with this same key from the repo's `ANDROID_*` Actions secrets, fails unless the signer matches the pinned certificate above, and attaches the APK to the release. Monroe's F-Droid repo (https://monroes.tech/fdroid/repo) picks it up from there, with the listing from `fastlane/metadata/android/en-US/`. The recovery requirement below still applies before 1.1.1.
+
+## Build a signed release locally
 
 Load the secret from macOS Keychain without printing it:
 

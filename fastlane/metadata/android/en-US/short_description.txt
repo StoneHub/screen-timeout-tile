@@ -1,0 +1,1 @@
+Switch the screen timeout between 30 seconds and 10 minutes from Quick Settings

@@ -1,0 +1,6 @@
+- First signed release.
+- In-app legend explaining the 10-minute, 30-second and permission icons.
+- Missing or unreadable timeout values show as unavailable instead of a false 30-second value.
+- Handles failures when opening system settings or requesting tile placement without crashing.
+- Shows an error on the tile when a timeout change fails.
+- Better Quick Settings accessibility and Android 7-9 labels.
