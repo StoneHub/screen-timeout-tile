@@ -23,7 +23,7 @@
 ## Checks Run
 
 ```bash
-ANDROID_HOME=/Users/monroe/Library/Android/sdk ANDROID_SDK_ROOT=/Users/monroe/Library/Android/sdk ./gradlew :app:testDebugUnitTest :app:compileDebugAndroidTestKotlin :app:installDebug --console=plain
+ANDROID_HOME="$HOME/Library/Android/sdk" ANDROID_SDK_ROOT="$HOME/Library/Android/sdk" ./gradlew :app:testDebugUnitTest :app:compileDebugAndroidTestKotlin :app:installDebug --console=plain
 git diff --check
 ```
 
