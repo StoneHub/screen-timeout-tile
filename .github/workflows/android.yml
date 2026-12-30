@@ -1,9 +1,16 @@
 name: Android CI
 
+# Docs-only changes skip this workflow: nothing here reads them.
 on:
   pull_request:
+    paths-ignore:
+      - "**/*.md"
+      - "docs/**"
   push:
     branches: [master]
+    paths-ignore:
+      - "**/*.md"
+      - "docs/**"
 
 permissions:
   contents: read
